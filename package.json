@@ -5,6 +5,9 @@
   "author": "Browserbase <support@browserbase.com>",
   "license": "MIT",
   "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "keywords": [
     "browserbase",
     "stagehand",
